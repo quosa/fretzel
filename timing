@@ -1,0 +1,48 @@
+jan11
+ - evening claude chat about available apps that turned into an idea to write yet another app for this :-D
+ - installed a few apps and htey were either limited/paywalled
+ - tried a web app that worked the wrong way (fret to note)
+ - asked for basic requirements for a simple app that does note to fret
+
+jan12
+ - copy-pasted teh requirements to fretty.md
+ - tidied up the file with copilot / gpt-5 :-D
+ - tossed the req file to claude code
+    --> got a skeleton in 5min
+
+ - spent way too long (30min) installing xcode updates :-D
+
+ - created a new xcode ios app project "Fretty"
+ - fi.jussikuosa.Fretty bundle id
+ - used OpenAI GPT-5 to generate teh app icon(s)
+
+        Can you generate iOS app icon(s) for Fretty? It's a music learning app that helps identify notes on the guitar fretboard.
+
+        Use your own idea but I thought it might have some note and part of a guitar fretboard
+
+ - got stuck waiting for the xcode updates to download (45min):-/
+
+ - debugged the build and iterated the layout and note placement a bit
+
+19:11
+
+dinner and ski binding tuning break
+
+21.13
+ - debugging, adding a few unit tests
+ - basic note display on staff works
+
+21.49
+ - add app icon
+ - try on real device
+ - GOT THE APP RUNNING ON MY IPHONE! :-D
+ - bug: clef centered
+23
+
+Jan13
+ - renamed the entire project from Fretty to Fretzel
+ - retry upload to app store connect
+ - fixed a ton of small submission blockers adn got it done on 2h
+ - submitted for review
+   - https://appstoreconnect.apple.com/apps/6757741831/distribution/reviewsubmissions/details/b734486b-9945-4277-9353-685f26d58882
+   -

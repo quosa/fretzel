@@ -1,0 +1,60 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# Xcode build artifacts
+build/
+DerivedData/
+*.xcarchive
+
+# Xcode user-specific files
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+!default.pbxuser
+!default.mode1v3
+!default.mode2v3
+!default.perspectivev3
+xcuserdata/
+*.xcuserstate
+*.moved-aside
+
+# Xcode SCM & metadata
+*.xccheckout
+*.xcscmblueprint
+
+# Swift Package Manager
+.build/
+Packages/
+Package.pins
+# For apps, you may commit Package.resolved; uncomment to ignore if desired.
+# Package.resolved
+
+# CocoaPods (not present, but safe to ignore if added later)
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace/
+
+# Archives & Symbols
+*.dSYM
+*.dSYM.zip
+
+# General
+*.log
